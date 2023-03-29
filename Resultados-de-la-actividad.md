@@ -14,7 +14,7 @@ Welcome to the Actividad-2.1-Parametrizaci-n-de-trayectorias- wiki!
     c) x =3cos(t)−cos(3t), y = 4sin(3t), t ∈ [0,2π]
     d) x = cos(t) + 1/2cos(7t) + 1/3sen(17t), y = sen(t) + 1/2sen(7t) + 1/3cos(17t), t ∈ [0,2π]
     e) x =17cos(t)+7cos(17+7t), y = 17sen(t) −7sen(17t), t ∈ [0,2π]
-    f) x =2cos(t), y = 2sen(t), 7 t), t ∈ [0,14π]
+    f) x =2cos(t), y = 2sen(t), t ∈ [0,14π]
     g) x =5t−4sen(t), y = 5−4cos(t), t ∈ [−2π,2π]
     h) x =4cos(t)+cos(4t), y = 4sen(t) −sen(4t), t ∈ [0,2π]
     i) x =sen(2t), y = sen(3t), t ∈ [0,2π]
@@ -35,7 +35,7 @@ Welcome to the Actividad-2.1-Parametrizaci-n-de-trayectorias- wiki!
 **e) x =17cos(t)+7cos(17+7t), y = 17sen(t) −7sen(17t), t ∈ [0,2π]**
 
 
-**f) x =2cos(t), y = 2sen(t), 7 t), t ∈ [0,14π]**
+**f) x =2cos(t), y = 2sen(t), t ∈ [0,14π]**
 
 
 **g) x =5t−4sen(t), y = 5−4cos(t), t ∈ [−2π,2π]**
