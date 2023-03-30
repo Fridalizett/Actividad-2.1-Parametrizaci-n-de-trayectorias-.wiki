@@ -5,6 +5,22 @@ Welcome to the Actividad-2.1-Parametrizaci-n-de-trayectorias- wiki!
 
 ![Captura de pantalla de 2023-03-29 16-52-37](https://user-images.githubusercontent.com/100945720/228685510-f988999a-6f60-4b83-a300-8700afe18a29.png)
 
+```Matlab
+%la proyecci-on de trayectoria
+t=[0:0.01:2*pi];
+
+%Se definen las funciones en 2D
+x1 = 2*cos(t);
+y1 = 2*sin(t);
+
+comet (x1,y1)
+
+```
+
+
+![Captura de pantalla de 2023-03-30 15-06-12](https://user-images.githubusercontent.com/100945720/228964584-d57ba97d-c3a4-4c1f-a031-4ca56e424374.png)
+
+
 **Obtener las siguientes trayectorias definidas a partir de curvas paramétricas**
 
      
