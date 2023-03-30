@@ -26,12 +26,19 @@ x1 = cos(t);
 y1 = sin(3*t);
 comet (x1,y1)
 ```
-![Captura de pantalla de 2023-03-30 15-13-09](https://user-images.githubusercontent.com/100945720/228965876-0df316c8-10be-41da-a737-becabd2fe588.png)
-
+![Captura de pantalla de 2023-03-30 15-18-18](https://user-images.githubusercontent.com/100945720/228966888-787fd04b-5c50-4920-9ed7-4ca41ac21f81.png)
 
 ```Matlab
+%la proyecci-on de trayectoria
+t=[0:0.01:2*pi];
+
+%Se definen las funciones en 2D
+x1 = 1.5*cos(t) - cos(20*t);
+y1 = 1.5*sin(t) - sin(20*t);
+comet (x1,y1)
 
 ```
+![Captura de pantalla de 2023-03-30 15-31-51](https://user-images.githubusercontent.com/100945720/228969365-852458f8-5fc2-406f-be2d-168266bb5fcb.png)
 
 
 
