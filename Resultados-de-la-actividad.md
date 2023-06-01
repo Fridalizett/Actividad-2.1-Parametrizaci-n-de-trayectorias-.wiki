@@ -104,48 +104,87 @@ comet (x1,y1)
 **d) x = cos(t) + 1/2cos(7t) + 1/3sen(17t), y = sen(t) + 1/2sen(7t) + 1/3cos(17t), t ∈ [0,2π]**
 
 ```Matlab
-
+t=[0:0.01:2*pi];
+%Se definen las funciones en 2D
+x=cos(t) + (1/2)*cos(7*t) + (1/3)*sin(17*t);
+y=sin(t) + (1/2)*sin(7*t) + (1/3)*cos(17*t);
+comet (x,y)
 ```
+![image](https://github.com/Fridalizett/Actividad-2.1-Parametrizaci-n-de-trayectorias-/assets/100945720/c69580df-cfc3-468f-acb9-6c30d32fbfa1)
 
 
 **e) x =17cos(t)+7cos(17+7t), y = 17sen(t) −7sen(17t), t ∈ [0,2π]**
 
 ```Matlab
-
+t=[0:0.01:2*pi];
+%Se definen las funciones en 2D
+x=17*cos(t)+7*cos(17+7*t);
+y=17*sin(t)-7*sin(17*t+7*t);
+comet (x,y)
 ```
+![image](https://github.com/Fridalizett/Actividad-2.1-Parametrizaci-n-de-trayectorias-/assets/100945720/db47377e-83b1-4cf2-9163-4fd0ed928c96)
 
 
 **f) x =2cos(t), y = 2sen(t), t ∈ [0,14π]**
 
 ```Matlab
+t=[0:0.01:14*pi];
+%Se definen las funciones en 2D
+x=2*cos(t);
+y=2*sin(t);
+comet (x,y)
 
 ```
+![image](https://github.com/Fridalizett/Actividad-2.1-Parametrizaci-n-de-trayectorias-/assets/100945720/75b6e348-d1ee-48ae-aa13-0d86d130f04a)
 
 
 **g) x =5t−4sen(t), y = 5−4cos(t), t ∈ [−2π,2π]**
 
 ```Matlab
+t=[-2*pi:0.01:2*pi];
+%Se definen las funciones en 2D
+x=5*t-4*sin(t);
+y=5-4*cos(t);
+comet (x,y)
 
 ```
+![image](https://github.com/Fridalizett/Actividad-2.1-Parametrizaci-n-de-trayectorias-/assets/100945720/30d2490a-3ad1-405e-a244-30dc20bfae3d)
 
 
 **h) x =4cos(t)+cos(4t), y = 4sen(t) −sen(4t), t ∈ [0,2π]**
 
 ```Matlab
+t=[0:0.01:2*pi];
+%Se definen las funciones en 2D
+x=4*cos(t)+cos(4*t);
+y=4*sin(t)-sin(4*t);
+comet (x,y)
+
 
 ```
+![image](https://github.com/Fridalizett/Actividad-2.1-Parametrizaci-n-de-trayectorias-/assets/100945720/43f3614d-3ce2-47b6-b28d-d9ddaf7430aa)
 
 
 **i) x =sen(2t), y = sen(3t), t ∈ [0,2π]**
 
 ```Matlab
-
+t=[0:0.01:2*pi];
+%Se definen las funciones en 2D
+x=sin(2*t);
+y=sin(3*t);
+comet (x,y)
 ```
+![image](https://github.com/Fridalizett/Actividad-2.1-Parametrizaci-n-de-trayectorias-/assets/100945720/c57bfaf5-ecb2-4da5-920d-22b6c454aa2c)
 
 
 **j) x =sen(4t), y = sen(5t), t ∈ [0,2π]**
 
 ```Matlab
-
+t=[0:0.01:2*pi];
+%Se definen las funciones en 2D
+x=sin(4*t);
+y=sin(5*t);
+comet (x,y)
 ```
+![image](https://github.com/Fridalizett/Actividad-2.1-Parametrizaci-n-de-trayectorias-/assets/100945720/d7536c1c-63d2-48d8-b566-1b9ce098d188)
 
